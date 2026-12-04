@@ -24,7 +24,7 @@ ai_snake_game/
 1. Install dependencies:
    ```bash
    cd rules
-   pip install -r requirements.txt
+   pip install pygame
    ```
 2. Run the game:
    ```bash
