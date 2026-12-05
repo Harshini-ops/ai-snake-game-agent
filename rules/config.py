@@ -1,0 +1,71 @@
+"""Configuration constants for the AI Snake Game."""
+
+# Grid and window dimensions
+GRID_COLS = 20
+GRID_ROWS = 20
+CELL_SIZE = 28
+
+BOARD_WIDTH = GRID_COLS * CELL_SIZE      # 560 px
+BOARD_HEIGHT = GRID_ROWS * CELL_SIZE     # 560 px
+PANEL_WIDTH = 280
+
+WINDOW_WIDTH = BOARD_WIDTH + PANEL_WIDTH  # 840 px
+WINDOW_HEIGHT = BOARD_HEIGHT              # 560 px
+
+# Frame rate and movement speed (milliseconds between snake steps)
+# Larger delay = slower snake movement
+FPS = 60
+AI_MOVE_DELAY_MS = 110
+MANUAL_MOVE_DELAY_MS = 320
+MIN_MOVE_DELAY_MS = 50
+MAX_MOVE_DELAY_MS = 650
+SPEED_STEP_MS = 40
+
+# Movement direction vectors: (dx, dy)
+UP = (0, -1)
+DOWN = (0, 1)
+LEFT = (-1, 0)
+RIGHT = (1, 0)
+
+ALL_DIRECTIONS = (UP, DOWN, LEFT, RIGHT)
+
+OPPOSITE_DIR = {
+    UP: DOWN,
+    DOWN: UP,
+    LEFT: RIGHT,
+    RIGHT: LEFT,
+}
+
+DIR_NAMES = {
+    UP: "UP",
+    DOWN: "DOWN",
+    LEFT: "LEFT",
+    RIGHT: "RIGHT",
+}
+
+# Color palette (RGB)
+BG_COLOR = (18, 22, 31)
+BOARD_BG = (24, 30, 42)
+GRID_LINE_COLOR = (34, 42, 58)
+PANEL_BG = (20, 25, 36)
+PANEL_BORDER = (52, 64, 88)
+
+SNAKE_HEAD_COLOR = (56, 217, 169)
+SNAKE_BODY_COLOR = (32, 164, 128)
+SNAKE_OUTLINE_COLOR = (16, 95, 75)
+
+FOOD_COLOR = (255, 92, 108)
+FOOD_GLOW_COLOR = (255, 145, 155)
+
+TEXT_COLOR = (238, 242, 248)
+MUTED_TEXT_COLOR = (148, 163, 184)
+ACCENT_COLOR = (96, 165, 250)
+SUCCESS_COLOR = (52, 211, 153)
+WARNING_COLOR = (251, 191, 36)
+DANGER_COLOR = (248, 113, 113)
+
+BUTTON_COLOR = (41, 51, 70)
+BUTTON_HOVER_COLOR = (58, 73, 100)
+BUTTON_ACTIVE_COLOR = (37, 99, 235)
+BUTTON_BORDER_COLOR = (75, 90, 118)
+BUTTON_TEXT_COLOR = (241, 245, 249)
